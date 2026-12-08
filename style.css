@@ -1,0 +1,369 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 0;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 23px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.nav-logo {
+  display: inline-flex;
+  align-items: center left;
+  text-decoration: none;
+}
+
+.nav-logo img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  color: #0d1b2a;
+  text-decoration-color: #061018;
+  background-color: white;
+}
+
+.nav-links a {
+  color: #03070c;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color:  #00008B;
+}
+
+.nav-btn {
+  background-color:  #19aceb;
+  color: #061018;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 22px;
+  border-radius: 9px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-btn :hover {
+  background-color:  #00008B;
+}
+
+
+
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 78vh;
+  background-image: url("./images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 7, 0.92),
+    rgba(0, 2, 5, 0.72),
+    rgba(20, 20, 20, 0.88)
+    rgba(0, 0, 0, 0.88)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+}
+
+.hero-title {
+  color: #ffffff;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 700;
+  line-height: .15;
+  margin-bottom: 18px;
+  margin-top: 200px;
+}
+
+
+.hero-description {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 580px;
+  margin: 0 auto 30px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color:  #19aceb;
+  color: #061018;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+  margin-top: 434px;
+}
+
+.hero-btn:hover :hover {
+  background-color:  #00008B;
+}
+
+
+.speakers-section {
+  width: 100%;
+  background-color: white;
+  padding: 90px 24px;
+}
+
+.speakers-container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.speakers-heading {
+  color: black;
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.speaker-card {
+  background-color: white;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.speaker-photo {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.speaker-track {
+  
+  font-size: 12px;
+  font-weight: 600;
+  color: #38bdf8;
+  background-color: white;
+  padding: 00px;
+  border-radius: 00px;
+  margin-bottom: 10px;
+}
+
+.speaker-name {
+  color: black;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.speaker-role {
+  color: #909499;
+  font-size: 0.95rem;
+}
+
+.spot-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 88px 24px;
+}
+
+.spot-container {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.spot-header {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.spot-heading {
+  color: #0b1320;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+
+.spot-subtext {
+  color: #64748b;
+  font-size: 0.92rem;
+}
+
+.spot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.spot-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.spot-card-pro {
+  background-color: #071120;
+  border-color: #071120;
+}
+
+.spot-tier {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.spot-tier-pro {
+  color: #3b82f6;
+}
+
+.spot-price {
+  color: #0b1320;
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.spot-price-pro {
+  color: #ffffff;
+}
+
+.spot-unit {
+  color: #64748b;
+  font-size: 0.8rem;
+  margin-bottom: 18px;
+}
+
+.spot-unit-pro {
+  color: #94a3b8;
+}
+
+.spot-divider {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.spot-divider-pro {
+  border-top-color: rgba(255, 255, 255, 0.14);
+}
+
+.spot-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  flex-grow: 1;
+}
+
+.spot-list li {
+  position: relative;
+  padding-left: 16px;
+  color: #475569;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.spot-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.spot-list-pro li {
+  color: #cbd5e1;
+}
+
+.spot-list-pro li::before {
+  color: #3b82f6;
+}
+
+.spot-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 11px 16px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.spot-btn-outline {
+  background-color: #ffffff;
+  color: #2563eb;
+  border: 1px solid #bfdbfe;
+}
+
+.spot-btn-outline:hover {
+  background-color: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.spot-btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.spot-btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
