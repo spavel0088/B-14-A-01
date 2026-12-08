@@ -56,7 +56,7 @@
 }
 
 .nav-btn {
-  background-color:  #19aceb;
+  background-color:  #10a9eb;
   color: #061018;
   text-decoration: none;
   font-size: 14px;
@@ -67,7 +67,8 @@
 }
 
 .nav-btn :hover {
-  background-color:  #00008B;
+  color:  #eaeaf8;
+  background-color: #00008B;
 }
 
 
@@ -88,7 +89,7 @@
   padding: 80px 24px;
 }
 
-.hero-overlay {
+.hero-head {
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -187,7 +188,7 @@
   
   font-size: 12px;
   font-weight: 600;
-  color: #38bdf8;
+  color: #77c7e9c9;
   background-color: white;
   padding: 00px;
   border-radius: 00px;
@@ -206,6 +207,11 @@
   font-size: 0.95rem;
 }
 
+
+
+
+
+
 .spot-section {
   width: 100%;
   background-color: #ffffff;
@@ -215,19 +221,24 @@
 .spot-container {
   max-width: 1080px;
   margin: 0 auto;
+
 }
 
 .spot-header {
   text-align: center;
+
   margin-bottom: 52px;
 }
 
 .spot-heading {
+
   color: #0b1320;
   font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 700;
+
   letter-spacing: -0.02em;
   margin-bottom: 10px;
+
 }
 
 .spot-subtext {
@@ -238,6 +249,7 @@
 .spot-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+
   gap: 24px;
   align-items: stretch;
 }
@@ -245,24 +257,31 @@
 .spot-card {
   background-color: #f8fafc;
   border: 1px solid #e2e8f0;
+
   border-radius: 12px;
   padding: 28px 24px;
+
+
   display: flex;
   flex-direction: column;
 }
 
 .spot-card-pro {
   background-color: #071120;
+
   border-color: #071120;
 }
 
 .spot-tier {
   display: block;
   font-size: 0.72rem;
+
+
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #64748b;
+  
   margin-bottom: 10px;
 }
 
@@ -368,6 +387,15 @@
   border-color: #1d4ed8;
 }
    
+
+
+
+
+
+
+
+
+
 .tracks-section {
   width: 100%;
   background-color: #f8fafc;
@@ -403,20 +431,28 @@
   gap: 24px;
 }
 
+
 .track-card {
   background-color: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 24px;
   display: flex;
+
+
   flex-direction: column;
   gap: 10px;
 }
 
 .track-tag {
   display: inline-block;
+
+
   width: fit-content;
   font-size: 0.75rem;
+
+
+
   font-weight: 600;
   color: #2563eb;
   background-color: #eff6ff;
@@ -439,9 +475,13 @@
 
 .site-footer {
   width: 100%;
+
+
   background-color: #070b14;
   color: #cbd5e1;
   padding: 56px 24px 36px;
+
+
 }
 
 .footer-container {
@@ -466,11 +506,15 @@
 .footer-logo img {
   height: 36px;
   width: auto;
+
+
   display: block;
 }
 
 .footer-socials {
   display: flex;
+
+
   align-items: center;
   gap: 22px;
   flex-wrap: wrap;
@@ -479,6 +523,8 @@
 .footer-socials a {
   color: #cbd5e1;
   text-decoration: none;
+
+
   font-size: 0.92rem;
   font-weight: 500;
   transition: color 0.2s ease;
@@ -488,13 +534,19 @@
   color: #ccd4d8;
 }
 
+
+
 .footer-divider {
   border: none;
+
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   margin: 32px 0 24px;
 }
 
+
+
 .footer-bottom {
+
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -502,7 +554,10 @@
   gap: 12px;
 }
 
+
+
 .footer-copy {
   color: #94a3b8;
+
   font-size: 0.88rem;
 }
