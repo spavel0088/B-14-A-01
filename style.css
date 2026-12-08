@@ -511,9 +511,11 @@
   display: block;
 }
 
+
 .footer-socials {
   display: flex;
 
+  
 
   align-items: center;
   gap: 22px;
